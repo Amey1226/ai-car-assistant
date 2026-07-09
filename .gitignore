@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (generated at runtime)
+backend/data/chroma/
+backend/data/car_assistant.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+*.err
+
+# Misc
+.env
+.DS_Store
